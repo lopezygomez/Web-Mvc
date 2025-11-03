@@ -1,0 +1,647 @@
+
+
+/* Paleta de colores */
+:root {
+    --clfieldset: aliceblue;
+    --clCapaselBody: #eaede3;
+    --clCapaselNavTop: #DFE2E5;    
+    --clCapaselNav: #FBF9F1;
+    --clAutocomplete: #FAD7A0;
+    
+}
+
+
+/* Barra TITULO SUPERIOR   */
+#navTitulo {
+    background-color: aliceblue;
+}
+
+#logo {
+    width: 120px;
+    height: 30px;
+}
+
+#tabGeneral {
+    /*width:1280px;*/
+    padding:0px;
+}
+
+
+/*Formularios de tablas que necesitan scroll */
+#frmConductores .tblGeneral, #frmPoblaciones .tblGeneral, #frmBases .tblGeneral, #frmTarifario .tblGeneral, #frmTiposServicios .tblGeneral, #frmEstadoServicios .tblGeneral, #frmEstadoServicios .tblGeneral {
+    height: 800px;
+}
+
+#tbTerceros{
+    height:700px;
+}
+
+
+ #capaGenServicios {     
+     /*OK width: 700px;*/
+ }
+
+
+/* #region AsignarSelec --------------------*/
+#capaAsignarSelec nav {
+    display: flex;
+    justify-content: center; 
+    background-color:blanchedalmond;
+}
+
+#capaAsignarSelec .modal-body {
+    padding: 0.1rem;
+}
+
+#capaAsignarSelec fieldset {
+    padding: 0.2rem;
+}
+
+
+/* #endregion AsignarSelec --------------------*/
+
+
+
+/* #region ImportExcel --------------------*/
+
+#numColumnsImport {
+    width: 4rem;
+    font-size: 1.5rem;
+}
+
+#frmImportExcel select {
+    font-size: 1.5rem;
+}
+
+
+#frmImportExcel {
+    width: 150rem;
+    height: 182rem;
+}
+
+#lisSheetPrevious {
+    height: 72rem;
+}
+
+
+#tbSheetPrevious {
+    width: 300rem;
+    background-color: white;
+}
+    /* En fila-fija estos valores deben de ser iguales en th y td */
+    #tbSheetPrevious th, #tbSheetPrevious td {
+        font-size: 1.2rem;
+        width: 14rem;
+        border: solid 1px bisque;
+    }
+
+    #tbSheetPrevious th {
+        color: black;
+        font-weight: bolder;
+    }
+
+    /* Primera columna de la tabla */
+    #tbSheetPrevious td:nth-child(1), #tbSheetPrevious th:nth-child(1) {
+        width: 3rem;
+        background-color: aliceblue;
+    }
+
+
+/*  Lista de hojas */
+#sheetNames {
+    background-color: aliceblue;
+}
+
+    /*  tabla */
+    #tbSheetNames td {
+        background-color: antiquewhite;
+    }
+
+    #tbSheetNames td:hover {
+        background-color: burlywood;
+        text-decoration: underline solid;
+        cursor: pointer;
+    }
+
+/* resultados de columnas de busqueda */
+
+    #tbResulFound td {   
+        background-color: azure;
+        font-size:1.4rem;
+        margin:0.1rem;
+    }
+    #tbResulNOFound td {  background-color:coral; }
+
+#ImportExcelNombreDocAdjunto{font-size:1.7rem;}
+
+#actualSheetName {
+    background-color:cornsilk;
+    font-size:1.6rem;    
+}
+
+/* #endregion ImportExcel --------------------*/
+
+
+/* #region HojasRuta --------------------*/
+
+#frmHojasRuta {
+    /*width: 90rem;*/
+    /*height: 70rem;*/
+    }
+
+    /*Solo primer nav  (la cabecera)*/
+    #frmHojasRuta > nav:first-child {
+        padding: 0rem;
+        background-color: var(--clCapaselNavTop);
+        font-size: 2rem;
+    }
+
+    #frmHojasRuta select, #frmHojasRuta input {
+        font-size: 1.4rem;
+        margin: 0.4rem;
+        margin-left: 2rem;
+    }
+
+    #frmHojasRuta fieldset nav {
+        background-color: bisque;
+        padding: 0.5rem;
+    }
+
+    #lisBusesHojasRuta, #lisCondHojasRuta {
+        height: 28rem;
+    }
+
+    #tbBusesHojasRuta, #tbCondHojasRuta {
+        text-align: center;
+        /*ref: alinea div al centro*/
+        max-width: fit-content; margin-left: auto; margin-right: auto;
+    }
+
+    #tbBusesHojasRuta th, #tbBusesHojasRuta td {
+        font-size: 1.3rem;
+    }
+
+    #tbCondHojasRuta th, #tbCondHojasRuta td {
+        font-size: 1.2rem;
+    }
+
+    #lisHojasRuta {
+        width: 90rem;
+        height: 65rem;
+    }
+
+    #tbHojasRuta {
+        width: 100rem;
+        background-color: beige;
+    }
+        #tbHojasRuta th, #tbHojasRuta td {
+            width: 12rem;
+            font-size: 1.2rem;
+            border: solid 1px bisque;
+        }
+
+
+    #frmHojasRuta .dropdown {
+        width: 50rem;   
+    }
+
+
+    #frmHojasRuta .dropdown li div {
+        padding:0.3rem;
+    }
+
+
+    #frmHojasRuta .dropdown-menu {
+        width: 51rem;
+}
+
+/* #endregion HojasRuta --------------------*/
+
+
+
+/* #region Planning --------------------*/
+
+
+#frmPlanning {
+    /*width: 200rem;*/
+    height: 90rem;
+}
+
+    #frmPlanning nav .cabItem {
+        margin-left: 0.1rem;
+    }
+
+
+#panResumPlanning {
+    padding: 0.5rem;
+    background-color: antiquewhite;
+}
+
+
+#resumPlanningAgr, #resumPlanningProp, #resumPlanningCond {
+    width: 28rem;
+}
+
+#panPlanningGen {
+    width: 280rem;
+    height: 85rem;
+}
+
+#tblPlanningCab {
+    padding: 0.2rem;
+}
+
+#panTblPlanning {
+    width: 260rem;
+    height: 77rem;
+}
+
+#tblPlanningDet {
+    width: 250rem;
+}
+
+/*#selAIncluirPlan input[type= "checkbox"] {*/
+
+#dropIncluirPlan input[type= "checkbox"] {
+    transform: scale(1.6); /* ref: para cambiar el tamaño del checkbox*/
+    margin: 1rem;
+    padding: 2.2rem;
+}
+
+
+
+#cabPlanning div {
+    background-color: gainsboro;
+    font-size: 1.4rem;
+    text-align: center;
+    padding: 0.2rem;
+    width: 5rem;
+    border-left: solid 2px white;
+}
+
+    #cabPlanning .finSemana {
+        background-color: aqua;
+        border-right: solid 2px red;
+    }
+
+
+#detPlanning {
+    display: flex;
+}
+    #detPlanning div {
+        background-color: aliceblue;
+        font-size: 1.3rem;
+        text-align: center;
+        padding: 0.2rem;
+        /*ref: 5rem igual a cellSize en .js    intentar recuperar información de tamaño */
+        width: 5rem;
+        margin-top: 0.1rem;
+        border-left: solid 1px gray;
+    }
+
+    #detPlanning .empty {   background-color: blanchedalmond;    }
+    #detPlanning .propio {  background-color:lightblue;   }
+    #detPlanning .agregado{ background-color:lightgreen;    }
+    #detPlanning .resta {   background-color: lightcoral;   }
+    #detPlanning .cond {    background-color:aquamarine;    }
+
+
+    #detPlanning .empty:hover, #detPlanning .propio:hover, #detPlanning .agregado:hover, #detPlanning .resta:hover, #detPlanning .cond:hover {
+        background-color: burlywood;
+        text-decoration: underline solid;
+        cursor: pointer;
+    }
+    
+/*nº de linea de descripción */
+#detPlanning .detlin {
+    background-color: blanchedalmond;
+}
+
+#cmbMesPlanning, #cmbAnoPlanning, #cmbBusPlanning {
+    font-size: 1.5rem;
+}
+
+
+
+#frmPlanning .dropdown div {
+    /*ref: alinea div al centro*/
+    /*max-width: fit-content;*/
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#dropTiposPlan > nav, #dropEstadosPlan > nav, #dropProvinciasPlan > nav, #dropProveedorPlan > nav, #dropIncluirPlan > nav {
+    background-color: LightGray;
+    font-size: 1.9rem;
+    margin: 0.2rem;
+}
+
+#dropIncluirPlan {
+    width: 28rem;
+}
+
+#dropTiposPlan .form-group, #dropEstadosPlan .form-group, #dropProvinciasPlan .form-group, #dropProveedorPlan .form-group {
+    padding: 0.5rem;
+    text-align: center;
+}
+
+#dropTiposPlan {
+    width: 30rem;
+}
+
+    #selTiposLocalizaPlan, #selEstadosLocalizaPlan {
+        background-color: antiquewhite;
+        text-align: left;
+    }
+
+#dropEstadosPlan {
+    width: 24rem;
+}
+
+  
+#dropProvinciasPlan {
+    width: 20rem;
+}
+
+    #panProvLocalizaPlan {
+        height: 60rem;
+    }
+
+    #selProvLocalizaPlan {
+        background-color: antiquewhite;
+        text-align: left;
+    }
+
+    #selProvLocalizaPlan li {
+        padding: 0rem;
+        margin: 0rem;
+    }
+
+
+#dropProveedorPlan {
+    width: 35rem;
+}
+
+    #dropProveedorPlan input[type=text] {
+        font-size: 1.5rem;
+    }
+        
+    #selProvLocalizaPlan li label {
+        font-size: 1.2rem;
+    }
+
+/*ref: resumen de proveedores */
+
+
+#lisProvPlanningAgr {
+    height: 45rem;
+}
+
+#lisProvPlanningProp {
+    height: 25rem;
+}
+
+#lisProvPlanningCond {
+    height: 45rem;
+}   
+
+/* #endregion Planning */
+
+
+
+
+/* #region bases --------------------*/
+
+#lisBases, #lisTarifario {
+    width: 55%
+}
+
+#frmBases {
+}
+
+#frmBasesEd {
+    width: 45%;
+}
+
+/* #endregion bases --------------------*/
+
+/* #region capaQry --------------------*/
+
+#capaQry input[type=text], #capaQry .fecha {
+    color: red;
+    font-size: 1.3rem;
+}
+
+#capaQry .btGen {
+    font-size: 1.4rem;
+}
+
+/*Solo primer nav  (la cabecera)*/
+#capaQry > nav:first-child {
+    padding: 0rem;
+    background-color: var(--clCapaselNavTop);
+}
+
+#capaQry select {
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+#capaQry ul {
+    list-style-type: none;
+    padding: 0.1rem;
+}
+
+#capaQry li label {
+    font-size: 1.3rem;
+    margin: 0rem;
+}
+
+#selOrdenQry {
+    color: darkgreen;
+    font-weight: bolder;
+}
+
+/* #endregion capaQry --------------------*/
+
+/* #region fechasPred --------------------*/
+
+#dvfechasPred > div {
+    width: 100%;
+    display: flex;
+}
+
+#dvfechasPred a {
+    font-size: 1.5rem;
+}
+
+    #dvfechasPred a:hover {
+        background: burlywood;
+        text-decoration: underline solid;
+        cursor: pointer;
+    }
+
+/* #endregion fechasPred --------------------*/
+
+/* #region CosteCobro --------------------*/
+
+#tbCosteCobro, #tbTotalServicios {
+    border: solid 2px black;
+    font-size: 12px;
+}
+
+    #tbCosteCobro input[type=text] {
+        font-size: 12px;
+        height: 20px;
+        width: 60px;
+        padding: 2px;
+        text-align: right;
+    }
+
+    #tbCosteCobro th, #tbTotalServicios th {
+        background-color: antiquewhite;
+        text-align: center;
+        border: solid 1px gray;
+        height: 30px;
+        padding: 5px;
+    }
+
+    #tbCosteCobro td, #tbTotalServicios td {
+        width: 60px;
+        height: 15px;
+        text-align: right;
+        padding: 5px;
+        border: solid 1px gray;
+    }
+
+        /* ref: Primera y ultima  columna de la tabla #tbCosteCobro td:nth-child(3n+1)   */
+        /*ref: Primera columna de la tabla */
+        #tbCosteCobro td:nth-child(1), #tbTotalServicios td:nth-child(1) {
+            width: 80px;
+            background-color: gainsboro;
+            font-weight: bold;
+            text-align: right;
+        }
+
+        /*ref: Ultima col de la tabla */
+        #tbCosteCobro td:nth-child(6n), #tbTotalServicios td:nth-child(6n) {
+            width: 80px;
+            font-weight: bold;
+            text-align: right;
+        }
+    /*ref: Ultima fila de la tabla */
+    #tbCosteCobro tr:last-child, #tbTotalServicios tr:last-child {
+        background-color: gainsboro;
+    }
+
+/* #endregion CosteCobro --------------------*/
+
+/* #region InformesServicios --------------------*/
+
+/* Informe de servicios y bases*/
+#InformesServicios {
+    /*  se calcula finamicamente, no puede definirse en css
+        width:480px;*/
+}
+
+    #InformesServicios .modal-header, #InformeBases .modal-header {
+        height: 45px;
+        padding: 4px;
+    }
+
+/* #endregion InformesServicios --------------------*/
+
+/* #region mail --------------------*/
+
+#mailTo {
+    width: 50rem;
+}
+
+#mailSubject {
+    width: 85%;
+}
+
+#mailBody {
+    width: 75rem;
+    height: 20rem
+}
+
+/* #endregion mail --------------------*/
+
+
+
+/* #region Parametros --------------------*/
+#frmParametros {
+    width: 75rem;
+    background-color:lightblue;
+}
+
+    #frmParametros .nav-tabs  {
+        background-color:blanchedalmond;
+    }
+
+    #frmParametros > div {
+        margin: 0.5rem;
+        /*background-color: red;*/
+    }
+
+
+    #frmParametros .form-control {
+        font-size: 1.5rem;
+        text-align: right;
+    }
+
+    #frmParametros table td {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+
+    #frmParametros label {      font-size: 1.5rem;    }
+
+    #frmParametros .tab-pane nav {
+        /*background-color: beige;*/
+        /*background-color: gray;*/
+    }
+
+    #tbAlertas, #tbAlertasConductores {
+        height: 10rem;
+    }
+
+
+/* #endregion Parametros --------------------*/
+
+
+
+
+
+/* #region Tarifario --------------------*/
+#frmTarifario .cabItem .form-control {
+    font-size: 1.4rem;
+}
+
+#frmTarifario .cabItem .btGen {
+    font-size: 1.6rem;
+}
+
+#frmTarifarioEd .form-control {
+    font-size: 1.4rem;
+}
+
+/* #endregion Tarifario --------------------*/
+
+/* #region OrdenCol --------------------*/
+
+/*Pendiente 3/4/19 , intentar sustituir por clase capaSel */
+#CapaOrdenCol {
+    width: 250px; /*sin uso, Se define dinamicamente en scrip */
+}
+
+    #CapaOrdenCol .modal-header {
+        height: 30px;
+        padding: 5px;
+        font-size: 12px;
+        background-color: beige;
+    }
+
+/* #endregion OrdenCol --------------------*/
+

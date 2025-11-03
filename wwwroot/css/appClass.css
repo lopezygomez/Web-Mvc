@@ -1,0 +1,950 @@
+
+
+/* Paleta de colores */
+:root {
+    --clfieldset: aliceblue;
+    --clCapaselBody: #eaede3;
+    --clCapaselNavTop: #DFE2E5;
+    --clCapaselNav: #FBF9F1;
+    --clAutocomplete: #FAD7A0;
+}
+
+
+
+body {
+    padding-top: 4rem;
+    font-size: 1.4rem;
+    color: black;
+}
+
+label {   font-size:1.4rem;    }
+
+
+section {
+    display: flex;
+}
+
+
+
+/* Formularios generales article */
+article {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+
+nav {
+    display: flex;
+    /* alineacion vertical */
+    flex-wrap: wrap;
+    align-content: center;
+    background-color: gainsboro;
+    /*background-color: var(--clCapaselNav);*/
+}
+
+
+
+nav label {  padding-right: 0.8rem; }
+nav img {    width: 120px;}
+
+
+dialog {
+    border: solid 2px bisque;
+    border-radius: 0.5rem;
+    box-shadow: 0px 3px 2px rgba(0,0,0,.2);
+
+    padding:0.3rem;
+}
+
+
+
+/* Ojo aun se usa en nav-tabs */
+.nav {
+    display: flex;
+    /* alineacion vertical */
+    flex-wrap: wrap;
+    align-content: center;
+    background-color: antiquewhite;
+
+
+    padding: 0rem;
+}
+
+
+
+    .nav img {         width: 120px;      }
+
+    .nav label {     
+        font-size: 14px;
+        padding-right: 8px;
+    }
+
+
+
+fieldset {
+    background-color: var(--clfieldset);
+    margin: 0.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0px 3px 2px rgba(0,0,0,.2);
+}
+
+    fieldset .form-control {
+        color: darkblue;
+        font-weight: 600;
+        padding: 0.2rem;
+        height: 2.8rem;
+        font-size: 1.2rem
+    }
+
+
+    fieldset > div {
+        margin: 0.2rem;
+    }
+
+
+    fieldset label {
+        font-size: 1.4rem;
+        font-weight: bold;
+        /*padding-left: 2.0rem;*/
+        margin-right: 0.4rem;
+    }
+
+    fieldset legend {
+        color: gray;
+        font-size: 1.4rem;
+        font-weight: bold;
+        padding-left: 2.0rem;
+        margin: 0rem;
+    }
+
+
+
+
+.navbar-fixed-top {
+    padding: 0.1rem !important;
+    border-bottom: 1px solid gray;
+}
+    .navbar-fixed-top .form-control {        
+        height: 25px;
+        font-size: 12px;
+    }
+
+.form-control {
+    padding: 0.2rem;
+    height: 30px;
+    font-size: 12px;
+}
+
+    .form-control.fecha, .fecha {
+        width: 9rem;
+        padding: 0.4rem 0.2rem;
+    }
+
+
+.cabItem {
+    padding: 2px;
+    /* colores en oscuro/negativo       color:white;       background:#2c3e50;      */
+    /* alineacion vertical */
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    align-items: baseline;
+}
+
+
+.cabItemR {
+    flex-direction: row-reverse;
+    margin-left: auto;
+    padding-right: 6px;
+}
+
+
+
+/* Paginador */
+.pager1 .pagination * {
+    font-size: 1.6rem;
+    padding: 0.2rem 1rem 0.2rem 1rem;
+    /*ref: padding:top rigtht bottom left;*/
+}
+
+    .pager1 .page-item a:hover {
+        background: burlywood;
+        text-decoration: underline solid;
+        cursor: pointer;
+    }
+
+
+
+/*Botones de minimizar maximizar */
+.BtnMaxMin {   
+    align-self:center;    
+    padding: 1px;
+    }
+
+    .BtnMaxMin i {      
+        padding: 2px; 
+        /*border: 1px solid black;*/        
+        /*margin:2px;*/    
+    }
+
+
+
+
+ /* SubFormularios generales */
+.suBfrmGen {    
+    margin: 2px;
+    border-radius: 0.5rem;
+    box-shadow: 0px 3px 2px rgba(0,0,0,.2);
+    margin: 0.4rem;
+}
+
+
+
+.labelInfo {
+    background-color:gainsboro;  
+    padding:5px;           
+    margin:1px;
+    border-radius:5px;
+}
+
+.labelInfo-p {
+    background-color: gainsboro;
+    padding: 5px;
+    margin: 1px;
+    border-radius: 5px;
+    font-size:1.1rem;
+    font-weight:lighter;
+}
+
+
+/* fija columna superior (th) de una tabla, requiere display: block; en la tabla tambien */
+.fila-fija {
+    display: block;
+    position: sticky;
+    top: 0;
+}
+    /* En fila-fija estos valores deben de ser iguales en th y td */
+    .fila-fija th, .fila-fija td {
+        font-size: 1.2rem;
+        padding-left: 0.2rem;        
+    }
+
+    .fila-fija th {
+        border: 1px solid #858282;
+        background-color: gainsboro;
+        text-align: center;
+    }
+        
+    .fila-fija td {        
+        border: 1px solid gainsboro;    
+    }
+
+.dropdown ul {
+    background-color:azure;
+    width:27rem;
+}
+
+/*Iconos de menu desplegalable */
+.dropdown i {
+    margin-right: 0.3rem;
+    margin-left: 0.3rem;
+}
+
+.dropdown li {
+    margin: 0.8rem;
+}
+    .dropdown li input[type=text] {
+        color: blue;
+        font-size: 1.4rem;
+    }
+
+    .dropdown li > div {
+        background-color: beige;
+        margin: 0.6rem;
+    }
+    
+    
+   
+
+/*Tabla de salidas y llegadas */
+.tbSalLlega {
+    border-radius: 0.5rem;
+    box-shadow: 0px 3px 2px rgba(0,0,0,.2);
+}
+
+    .tbSalLlega th {
+        background-color:cornsilk;
+        text-align: center;
+        height: 0.4rem;
+
+    }
+
+
+    .tbSalLlega td {
+        height: 0.4rem;
+        text-align: right;
+        /*border-top: solid 1px gray;*/
+        padding: 0.2rem;
+    }
+        /* ref: Primera columna de la tabla */
+        .tbSalLlega td:nth-child(1) {
+            background-color: antiquewhite;
+            padding: 0.5rem;
+        }
+
+/*    .tbSalLlega .fecha {       width: 75px;   }*/
+
+
+
+/* Boton accion general */
+.btGen {
+    align-items: center;
+    padding: 0.5rem;
+    padding-top: 0.3rem;
+    padding-bottom: 0.3rem;
+    color: blue;
+    font-size: 1.5rem;
+    background-color: antiquewhite;
+    border-radius: 0.5rem;
+    box-shadow: 0px 3px 2px rgba(0,0,0,.2);
+}
+    .btGen:hover {
+        background: burlywood;
+        text-decoration: underline solid;
+        cursor: pointer;
+    }
+
+/* Boton con check box 4/2/23 */
+.btcheck {
+    background-color:aliceblue;
+    border-radius: 0.5rem;
+    box-shadow: 0px 3px 2px rgba(0,0,0,.2);
+}
+
+    .btcheck label {
+        font-weight:normal;
+
+    }
+
+
+/* Grid en horizontal, tipo boton 31/7/24 */
+.btGrid * { display: flex;}
+
+/*Oculta cabecera de la tabla*/
+.btGrid th {  display: none;}
+
+.btGrid td {
+    margin: 0.3rem;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0px 3px 2px rgba(0,0,0,.2);
+}
+
+
+
+/* Barra de Botones */
+.btBar {
+    /*background :aqua;*/
+    /*width:35px;*/
+    align-items: center;
+    padding: 5px;
+    color: blue;
+    font-size: 14px;
+    
+}
+    /*separa texto de botones del icono */
+    .btBar * {
+        margin:3px;
+        }
+
+    .btBar:hover {    
+        background:burlywood;
+        text-decoration: underline solid;    
+        cursor:pointer;      
+    }
+
+/* Boton de cierre  */
+.btClose {    
+    align-items:center;
+    padding:5px;        
+}
+    .btClose:hover {    
+        background:burlywood;
+        cursor:pointer;      
+    }
+
+
+
+
+
+
+
+/* Paneles horizontales ---*/
+
+.panel-table > .panel-heading {
+    display: table-header-group;
+    background: transparent;
+}
+
+
+.panel-table > .panel-body {
+    display: table-row-group;
+}
+
+
+.panel-table > div > .tr {
+    display: table-row;
+}
+
+.panel-table .td {
+    display: table-cell;
+    padding: 0px;
+    border: 1px solid #ddd;
+    border-top: none;
+    border-left: none;
+}
+
+.panel-table > .panel-footer {
+    display: table-footer-group;
+    background: transparent;
+}
+
+
+/* FIN Paneles horizontales */
+
+
+
+/* Aumenta separación de iconos 
+.glyphicon, .fa, .fas, .far {    padding: 1px 3px 1px 1px;}
+    */
+
+
+/* estrecha pies de formularios, usa borde superior */
+.modal-footer {
+    padding-top: 2px;
+    padding-bottom: 1px;
+    border-top: 1px solid #CCCCCC;        
+}
+
+
+/* Aumenta separación de etiquetas por la izqu. de los form-inline de bootstrap */
+.form-inline label {
+    padding: 1px 1px 1px 10px;
+}
+
+/* para grupos de botones informativos --*/
+.btinfor button, .btinfor a {
+    font-size: 1.2rem;
+}
+
+
+
+/* Resalta linea completa del grid*/
+.resaltaFila {
+    /*background-color: cadetblue !important;*/
+    border: 0.4rem solid cadetblue;
+}
+
+
+.resaltaFila2 {
+    border-bottom: 0.2rem solid blue;
+}
+
+
+
+
+.checkRow {
+    /*border: 0.2rem solid blue;*/
+    background-color:aqua;
+}
+
+
+.checkRowPlanning {
+    color: red;
+    font-weight: bold;
+}
+
+    .checkRowPlanning * {
+        color: aliceblue;
+        background-color: blue;
+    }
+
+
+.linFacturada {
+    background-color:aquamarine;
+    /*color:blue;*/
+}
+
+
+.btn{
+    text-align:left; 
+    /*border:solid 2px red;*/
+    }
+    
+    .btn:hover {
+        background: burlywood;
+        text-decoration: underline solid;
+        cursor: pointer;
+    }
+
+
+/* Cabecera de las tablas para ordenacion  */
+
+.cabOrdenadaAsc:before {
+    /* Incluye  icono "icon-sort-amount-asc"*/
+    color: blue;
+    /*-- previa con font awesome
+        font-family: "Font Awesome 5 Free";
+    content: "\f161";*/
+
+    font-family: "icomoon-20-08";
+    content: "\f160";
+    font-size: 1.5rem;
+    float: right;
+}
+
+.cabOrdenadaDesc:before {
+    /* Incluye icono icon-sort-amount-desc  */
+    color: brown;
+    /*font-family: "Font Awesome 5 Free";
+    content: "\f160";*/
+    font-family: "icomoon-20-08";
+    content: "\f161";
+    font-size: 1.5rem;
+
+    float: right;
+}
+
+
+.cabFiltrada:before {
+    /* Incluye icono "icon-filter_list_alt" */
+    color: green;
+    /*-- previa con font awesome
+        font-family: "Font Awesome 5 Free"; 
+        content: "\f0b0";*/
+    font-family: "icomoon-20-08";
+    content: "\f4a7";
+    font-size: 2rem;
+
+    float: left;
+    /*padding: 0rem;
+    margin: 0rem;*/
+
+}
+
+
+
+/*Formato de columna ordenable*/
+.cabOrdenable  {     
+        background-color:azure !important;                        
+    }
+
+    .cabOrdenable:hover {    
+        background-color:antiquewhite !important;
+        text-decoration: underline solid; 
+    }
+
+    .cabOrdenable:before {
+         /* Incluye un icono
+        font-family: 'Glyphicons Halflings';
+        content: "\e094";
+        float: right;        */         
+    }
+
+
+
+/* Campos con autocompletar  */
+.autcPobla  {
+    /*background-color:hotpink;*/
+}
+
+    .autcConductor  {
+        /*background-color:hotpink;*/
+    }
+
+
+
+/*checkbox de seleccion en el grid */
+.ckb{
+      /*width: 15px;   height: 15px;*/
+}
+
+.grid1 {  
+    /*padding: 1px 2px;*/
+    /*font-size: 26px;*/      }
+
+/* para cada fila del grid */
+.grid1 td {
+    /*padding: 5px 4px;*/
+    /*text-align:left;*/ 
+    height:10px;
+    border: solid 1px gainsboro;    
+    font-size: 12px;           
+}
+
+
+
+
+
+
+/* paginador bootpag */
+.pagination {
+    padding:0px;
+    margin:0px;    
+}
+
+
+.panelP { 
+    border: 1px solid #858282;
+    padding: 0px;    
+    font-size: 14px;
+    z-index: 4;
+}
+    .panelP .modal-header, .panelP .modal-footer {        
+        font-weight: bold;
+        padding: 8px;
+    }
+     
+    .panelP .modal-header {
+        height:50px;
+        background-color: lightgray;     
+}
+
+
+.frmOculto { 
+    display: none;
+    position: absolute;
+    background-color: #d8e3eb;    
+    border: 1px solid #858282;
+    padding: 0px;    
+    font-size: 14px;
+    z-index: 4;
+}
+     .frmOculto .modal-header { 
+        height:55px;       
+        font-weight: bold;
+        padding: 8px;
+    }
+
+     /* para cada fila del grid  */
+    .frmOculto .grid1 td {        
+        font-size: 12px;
+    }
+
+
+/* campos no modificables ,solo lectura de formulario */
+    .noMod {       
+        background-color:gainsboro;
+    }
+    
+ 
+
+/* para editar en posición del cursor, Grid, tablas, etc*/
+.capaEd {
+    display: none; position: absolute;z-index:5;
+}
+
+.selFechas {
+    /*centrado */
+    margin: auto;
+    width: 95%;
+    
+}
+    .selFechas thead {
+        background-color: mintcream;
+        text-align: center;    
+    }
+    .selFechas thead * {
+        margin: 5px;       
+    }
+    .selFechas  table {
+        width: 100%;
+        border: 1px solid gray;
+    }
+
+    .selFechas td {
+        text-align: center;
+        /*border: 2px solid green;*/
+    }
+
+
+/*Obsoleto, solo en planning */
+.SelFechas:hover{    
+    text-decoration:underline;    
+    background-color:antiquewhite;
+    border: solid 2px green
+}
+
+/* capa con Tooltip de informacion */
+.toolTipInfo {
+    position: absolute;
+    z-index: 5;
+    background-color:cornsilk;
+    border-radius: 0.8rem;
+    box-shadow: 1px 1px 2px rgba(0,0,0,.5);
+    padding: 1rem;
+}
+
+
+/* Capas de seleccion, en cabeceras de grid, contenido dinamico, etc--
+    Pendiente 3/4/19 ,  sustituir en CapaOrdenCol por esta en lugar de .clase 
+*/
+
+.capaSel {
+    position: absolute;
+    z-index: 5;
+    background-color: gainsboro;
+    border-radius: 0.8rem;
+    box-shadow: 1px 1px 2px rgba(0,0,0,.5);
+    padding: 0.3rem;
+}
+
+
+    .capaSel nav {
+        padding: 0.5rem;
+        background-color: var(--clCapaselNav);
+    }
+
+    /*Solo primer nav de capasel (la cabecera)*/
+    .capaSel > nav:first-child {
+        border-bottom: 1px solid gray;
+        background-color: var(--clCapaselNavTop);
+    }
+
+    .capaSel .form-group {
+        display: flex;
+        justify-content: center;
+        background-color: var(--clCapaselBody);
+        padding:0.5rem;
+        margin: 0.5rem;
+    }
+
+    .capaSel a, .capaSel input {
+        margin: 0.1rem;
+        padding: 0.5rem;
+        text-align: center;
+    }
+
+    .capaSel .fecha {
+        font-size: 1.5rem;
+    }
+
+    .capaSel input[type=text] {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+
+
+    .capaSel select {
+        font-size: 1.4rem;
+        text-align: center;
+    }
+
+    .capaSel input[type=checkbox] {
+        height: 1.2rem;
+        margin: 0.3rem;
+        transform: scale(1.5);
+    }
+
+    .capaSel ul {
+        list-style-type: none;
+    }
+
+    .capaSel li label {
+        font-size: 1.4rem;
+        padding:0.3rem;
+    }
+
+
+
+.capa {  display: none;
+        border: 1px solid #858282;
+        padding: 0px;
+        position: absolute;
+        background-color: #d8e3eb;
+        font-size: 14px;
+        z-index: 10;
+        margin-top:10px;
+        
+    }
+    .capa .modal-header, .capa .modal-footer {
+        background-color: #f0f5f8;
+        font-weight: bold;
+    }
+    .capa .form-group {
+        /*border-top: solid 1px gray;*/
+        padding: 0.3rem;
+    }
+
+ 
+.tbPlan {
+    /*width:800px;*/
+    font-size:10px;    
+    text-align:center;  
+    
+    }
+
+    .tbPlan th {
+        /*border: 1px solid #858282;*/ 
+        padding:2px;
+        text-align:center;  
+        height:40px;
+        background-color:lightgray;
+        font-size:12px;    
+        }
+
+    .tbPlan tr {
+        height:30px;        
+        font-size:11px;   
+        border-bottom: 1px solid #858282;      
+        }
+
+    .tbPlan tfoot td {
+        border: 1px solid #858282; 
+        text-align:center;  
+        height:50px;
+        background-color:#efebe6;
+        font-size:12px;    
+        }
+
+
+
+/* cambio de color al modificar un  campo */
+.campoModif {
+    background-color: beige;
+    border: 3px solid brown;
+}
+
+
+
+/*Validaciones de input */
+input:invalid {
+    border: 0.5rem solid red;
+}
+
+    input:invalid + span:after {
+        content: '✖';
+        /*content: 'ERROR';*/
+        padding-left: 0.2rem;
+        color: red;
+        font-weight: bold;
+        font-size: 2rem;
+    }
+
+
+
+.selFila{
+    /*color:beige;*/
+    background-color:burlywood;
+    }
+
+   
+
+
+/*Combos de seleccion de meses y otros */
+.selMes, #selSemanaTurno, #selTurno {    
+    font-size: 12px;
+    padding:2px;
+}
+
+
+
+.tblEdit {
+    font-size: 12px;
+}
+
+.tblEdit th  {    
+        background-color: antiquewhite; 
+        text-align: center;
+        border: solid 1px gray;    
+        height:30px;   
+        padding:5px;                    
+    }
+    
+      .tblEdit td  {        
+        /*width:85px;*/
+        height:15px;   
+        text-align: center;
+        padding:5px;
+        border: solid 1px gray;          
+    }
+     /*.tblEdit input[type=text] {        
+        height:30px;*/ /*para coincidir con los botones addon */
+        /*width:40px;
+        padding:2px;
+        text-align:center;
+    }*/
+
+
+
+.icon {
+    color: red;
+    font-size: 2.5rem;
+    margin-right: 0.5rem;
+}
+
+.icon-05 {  font-size: 0.5rem;}
+.icon-1 {  font-size: 1rem;}
+.icon-15 {  font-size: 1.5rem;}
+.icon-2 {  font-size: 2rem;}
+.icon-25 { font-size: 2.5rem;}
+.icon-3 {  font-size: 3rem;}
+.icon-35 { font-size: 3.5rem;}
+.icon-4 {  font-size: 4rem;}
+.icon-5 {  font-size: 5rem;}
+.icon-55 { font-size: 5.5rem;}
+.icon-7 { font-size: 7rem;}
+
+
+
+
+/*Box icons,  para centrarlos, color y tamaño por defecto */
+.bx {
+    vertical-align: top !important;
+    padding-right:0.3rem;
+    color:crimson;
+    font-size:2rem;
+}
+
+
+    /*Box icons 7/7/21 estilos personal*/
+    .bx-1 {    font-size: 0.9rem;}
+    .bx-2 {    font-size: 1.9rem;}
+    .bx-3 {    font-size: 2.5rem;}
+    .bx-4 {    font-size: 3.5rem;}
+    .bx-5 {    font-size: 4rem;}
+    .bx-6 {    font-size: 4.5rem;}
+
+
+
+
+.form-group {
+    margin-bottom: 1.0rem;
+}
+
+
+.msgAct2 {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba( 255, 255, 255, .8 ) url('../images/Loading.gif') 50% 50% no-repeat;
+}
+
+body.loading .msgAct2 {
+    display: block;
+}
+
+
+
+/*Jquery  ui */
+
+ul.ui-autocomplete {
+    z-index: 1100; /*Para que funcione autocomplete em form. modal */
+    background-color: var(--clAutocomplete);
+    font-size:1.5rem;
+}
+

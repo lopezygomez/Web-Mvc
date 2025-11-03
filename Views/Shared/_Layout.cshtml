@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html> 
+<html lang="en">
+    
+
+
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planning Page</title>
+
+    <!-- .css  -->
+     <!-- bootstrap 3-->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" />
+    <!-- jquery UI -->
+    <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/smoothness/jquery-ui.css" />
+         
+     <link href="css/app.css" rel="stylesheet" />
+     <link href="css/appClass.css" rel="stylesheet" />
+     <link href="lib/icomoon/style.css" rel="stylesheet" /> 
+
+
+    
+    <!-- .js  -->
+    <!-- jquery  -->
+    <script src="lib/jquery/dist/jquery.min.js"></script>
+
+    <script src="js/site.js" asp-append-version="true"></script>
+    <script src="js/util.js" asp-append-version="true"></script>
+    <script src="js/glb.js" asp-append-version="true"></script>
+    <script src="js/tablas.js" asp-append-version="true"></script>
+    <script src="js/provincias.js" asp-append-version="true"></script>
+    <script src="js/planning.js" asp-append-version="true"></script>
+    
+
+    
+
+@* // Especifico de VB Studio  en produccion esta en index.cshtml ------ *@
+    <script type="text/javascript">
+        window.apiUrl = '@ViewData["apiUrl"]';
+        window.IdUser = '@ViewData["IdUser"]';
+        window.HostIndex = '@ViewData["HostIndex"]';
+    </script>
+@* // Fin de script especifico de VB Studio ------ *@
+
+
+
+
+</head>
+<body>    
+    
+    @* <h1>NUEVA Layout </h1> *@
+    @RenderBody() 
+
+    @* <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody() 
+        </main>
+    </div>     *@
+
+
+</body>
+
+</html>
+ 

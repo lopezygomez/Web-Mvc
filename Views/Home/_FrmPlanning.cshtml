@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="es">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planning Page</title>
+
+
+</head>
+<body>  
+    
+<section >
+    <article id="frmPlanning">
+    <nav aria-label="Planning">
+        <div class="cabItem">
+            <i class="icon icon-table2 icon-3" style="color:darkmagenta"></i>
+        </div>
+        <div class="cabItem">
+            <h4 class="modal-title"> Planning </h4>
+        </div>
+        <div class="cabItem form-inline">            
+            <label>Año</label><select id="cmbAnoPlanning" class="selAno form-control"></select>
+            <label>Mes</label><select id="cmbMesPlanning" class="selMes form-control"></select>
+        </div>
+
+        <div class="cabItem">
+            <div id="btActPlanning" class="btGen" data-toggle="tooltip" title="Recarga/Actualiza de nuevo la información">
+                <i class="icon icon-refresh3 icon-2"></i>
+            </div>
+        </div>
+
+        <div class="dropdown cabItem">
+            <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">
+                <i class="icon icon icon-library_add icon-2"></i>Incluir
+            </button>
+            <div id="dropIncluirPlan" class="dropdown-menu" aria-labelledby="dropdownMenu">
+                <nav>
+                    <div class="cabItem">
+                        <i class="icon icon icon-library_add icon-3"></i> <label class="titulo">Servicios a Incluir</label>
+                    </div>
+                    <div class="cabItem">
+                        <i id="btActPlanning6" class="btGen icon icon-refresh3 icon-2" data-toggle="tooltip" title="Recarga/Actualiza de nuevo la información"></i>
+                    </div>
+
+                </nav>
+                <div class="form-group">
+                    <fieldset>
+                        <legend>Costes de Servicios a Incluir:</legend>
+                        <div id="selAIncluirPlan">
+                            <li>
+                                <i class="icon icon-tag11 icon-2"></i><input id="selIncluirPlanNoAsig" type="checkbox" checked="checked" value="0"> <label>SIN ASIGNAR</label>
+                            </li>
+                            <li>
+                                <i class="icon icon-handshake-o icon-2" style="color:darkgreen"></i><input type="checkbox" checked="checked" value="2"> <label>AGREGADOS</label>
+                             </li>
+                            <li>
+                                <i class="icon icon icon-travel-bus icon-2" style="color:darkblue"></i>
+                                <input type="checkbox" checked="checked" value="1">  <label>PROPIOS</label>
+                            </li>
+                            <li>
+                                <i class="icon icon-spoon-knife2 icon-2"></i>
+                                <input type="checkbox"  value="3">  <label>RESTAURANTES</label>
+                            </li>
+                        </div>
+                    </fieldset>
+                </div>
+                <div class="form-group">
+                    <fieldset>
+                        <legend>Conductores</legend>
+                        <div >
+                            <li>
+                                <i class="icon icon-sports_motorsports icon-3" style="color:darkblue"></i><input id="selIncluirPlanConductores" type="checkbox" value="9999"> <label>Conductores</label>
+                            </li>
+                            
+                        </div>
+                    </fieldset>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="dropdown cabItem" >
+            <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">
+                <i class="icon icon-star icon-2"></i>Tipos Local.
+            </button>
+
+            <div id="dropTiposPlan" class="dropdown-menu" aria-labelledby="dropdownMenu">
+                <nav>
+                    <div class="cabItem">
+                        <i class="icon icon-heart11"></i> <label class="titulo">Tipos Localizador</label>
+                    </div>
+                    <div class="cabItem">
+                        <i id="btActPlanning2" class="btGen icon icon-refresh3 icon-2" data-toggle="tooltip" title="Recarga/Actualiza de nuevo la información"></i>
+                    </div>
+                </nav>
+
+                <div class="cabItem">
+                    <div id="btMarkAllTiposPlan" class="btGen" data-toggle="tooltip" title="MARCA todos los elementos">
+                        <i class="icon icon-bookmark-outline-add1 icon-15"></i>
+                        Todos
+                    </div>
+                    <div id="btUnMarkAllTiposPlan" class="btGen" data-toggle="tooltip" title="DESMARCA todos los elementos">
+                        <i class="icon icon-bookmark_outline icon-2"></i>Ninguno
+                    </div>
+
+                </div>
+                <div class="form-group" >
+                    <div id="selTiposLocalizaPlan"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="dropdown cabItem">
+            <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">
+                <i class="icon icon-bulb icon-2"></i>Estados Local,
+            </button>
+
+            <div id="dropEstadosPlan" class="dropdown-menu" aria-labelledby="dropdownMenu">
+                <nav>
+                    <div class="cabItem">
+                        <i class="icon icon-bulb"></i> <label class="titulo">Estados Localizador</label>
+                    </div>
+                    <div class="cabItem">
+                        <i id="btActPlanning5" class="btGen icon icon-refresh3 icon-2" data-toggle="tooltip" title="Recarga/Actualiza de nuevo la información"></i>
+                    </div>
+                </nav>
+                <div class="cabItem">
+                    <div id="btMarkAllEstadosPlan" class="btGen" data-toggle="tooltip" title="MARCA todos los elementos">
+                        <i class="icon icon-bookmark-outline-add1 icon-15"></i>Todos
+                    </div>
+                    <div id="btUnMarkAllEstadosPlan" class="btGen" data-toggle="tooltip" title="DESMARCA todos los elementos">
+                        <i class="icon icon-bookmark_outline icon-2"></i>Ninguno
+                    </div>
+                </div>
+                <div class="form-group">
+                    <div id="selEstadosLocalizaPlan"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="dropdown cabItem">
+            <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">
+                <i class="icon icon-map11 icon-2"></i>Provincias
+            </button>
+
+            <div id="dropProvinciasPlan" class="dropdown-menu" aria-labelledby="dropdownMenu">
+                <nav>
+                    <div class="cabItem">
+                        <i class="icon icon-map11 icon-15"> </i><label class="titulo">Provincias</label>
+                    </div>
+                    <div class="cabItem">
+                        <i id="btActPlanning3" class="btGen icon icon-refresh3 icon-2" data-toggle="tooltip" title="Recarga/Actualiza de nuevo la información"></i>
+                    </div>
+                </nav>
+                <div class="cabItem">
+                    <div id="btMarkAllProvPlan" class="btGen" data-toggle="tooltip" title="MARCA todos los elementos">
+                        <i class="icon icon-bookmark-outline-add1 icon-15"></i>Todas
+                    </div>
+                    <div id="btUnMarkAllProvPlan" class="btGen" data-toggle="tooltip" title="DESMARCA todos los elementos">
+                        <i class="icon icon-bookmark_outline icon-2"></i>Ninguna
+                    </div>
+                </div>
+
+                <div class="form-group form-inline">
+                    <div id="btMarkProvDelega" class="btGen" data-toggle="tooltip" title="Selecciona las provincias de esta delegación">
+                        <i class="icon icon-bookmarks icon-2"></i>Esta Delegación
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <div id="panProvLocalizaPlan" class="suBfrmGen tblGeneral" style="overflow-x:auto; overflow-y:auto; ">
+                        <div id="selProvLocalizaPlan"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div  class="dropdown cabItem">
+            <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">
+                <i class="icon icon-handshake-o icon-15"></i> Proveedor
+                <i id="lbdropProveedorPlan" style="color:red">TODOS</i>
+            </button>            
+            <div id="dropProveedorPlan" class="dropdown-menu" aria-labelledby="dropdownMenu">
+                <nav>
+                    <div class="cabItem">
+                        <i class="icon icon-handshake-o icon-2"> </i>
+                        <label class="titulo">Transpor./Restaur.</label>
+                    </div>
+                    <div class="cabItem">
+                        <i id="btActPlanning4" class="btGen icon icon-refresh3 icon-2" data-toggle="tooltip" title="Recarga/Actualiza de nuevo la información"></i>
+                    </div>
+                </nav>
+                <div class="form-group form-inline">
+                    <input id="planProveId" type="text" class="form-control" style="width:5rem;" readonly="readonly">
+                    <input id="planProveTx" type="text" class="form-control autcTercero ui-autocomplete-input" placeholder="TODOS los Proveedores" autocomplete="off">
+                    <span id="btCancelFiltroProvePlan" class="btGen" data-toggle="tooltip" title="Anula este Filtro "><i class="icon icon-ic_fluent_filter_dismiss_16_regular icon-2"></i></span>
+                </div>
+                <div class="form-group form-inline">
+                    <a id="btSoloAsigProvePlan" class="btGen" data-toggle="tooltip" title="Con ALGUN Proveedores Asignado"><i class="icon icon-check-circle icon-2"></i>Asignados</a>
+                    <a id="btSoloNOAsigProvePlan" class="btGen" data-toggle="tooltip" title="SIN NINGUN Proveedores Asignado"> <i class="icon icon-ban icon-2"></i>NO Asignados</a>
+                </div>
+            </div>                
+        </div>
+
+        <div class="cabItem form-inline">
+            <label>Conductor</label>
+            <select id="ConductorPlanning" class="form-control selConductor" style="width:15rem;">  </select>
+        </div>
+        <div class="cabItem form-inline">
+            <label>Autocar</label>
+            <select id="cmbBusPlanning" class="form-control selAutocar " style="width:12rem;"></select>
+        </div>
+
+        <div class="cabItem form-inline">
+            <label>Usuario</label>
+            <select id="cmbUserPlanning" class="form-control selUsuario" style="width:15rem;"></select>            
+        </div>
+
+        <div class="cabItem cabItemR">
+            <div id="btExcelPlanning" class="btGen" data-toggle="tooltip" title="" aria-describedby="ui-id-23"><i class="icon icon-microsoftexcel1 icon-2"></i>Excel</div>
+        </div>
+
+        <div class="cabItemR"></div>    
+        <div class="cabItem"></div>     
+    </nav>
+
+    <div style="display:flex">
+        <div id="panResumPlanning">
+            <nav>
+                <label id="lbnRegPlanning" class="labelInfo"/>
+            </nav>
+
+            <fieldset id="resumPlanningCond">
+                <div>
+                    <nav>
+                        <div class="cabItem">
+                            <i class="icon icon-sports_motorsports icon-2 " style="color:darkblue;"></i> <label> <b>Conductores</b> </label>
+                        </div>
+                        <div class="cabItem ">
+                            <label id="lbnRegPlanningCond" class="labelInfo">0 Servicios</label>
+                        </div>
+
+                    </nav>
+                    <div id="lisProvPlanningCond" class="suBfrmGen tblGeneral" style="overflow-x:auto; overflow-y:auto;">
+                        <table id="tbProvPlanningCond" class="fila-fija"></table>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset id="resumPlanningAgr">
+                <div>
+                    <nav>
+                        <div class="cabItem">
+                            <i class="icon icon-handshake-o icon-15" style="color:green;"></i> <label> <b>Agregados</b> </label>
+                        </div>
+                        <div class="cabItem ">
+                            <label id="lbnRegPlanningAgr" class="labelInfo"></label>
+                        </div>
+                    </nav>
+                    <div id="lisProvPlanningAgr" class="suBfrmGen tblGeneral" style="overflow-x:auto; overflow-y:auto;">
+                        <table id="tbProvPlanning" class="fila-fija"></table>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset id="resumPlanningProp">   
+                <div>
+                    <nav>
+                        <div class="cabItem">
+                            <i class="icon icon-travel-bus icon-2 " style="color:darkblue;"></i> <label> <b>Propios</b> </label>
+                        </div>
+                        <div class="cabItem ">
+                            <label id="lbnRegPlanningProp" class="labelInfo">0 Servicios</label>
+                        </div>
+
+                    </nav>
+                    <div id="lisProvPlanningProp" class="suBfrmGen tblGeneral" style="overflow-x:auto; overflow-y:auto;">
+                        <table id="tbProvPlanningProp" class="fila-fija"></table>
+                    </div>
+                </div>
+            </fieldset>
+
+        </div>
+
+        <div id="panPlanningGen"  style="overflow-x:auto; overflow-y:auto; ">
+
+            <div id="tblPlanningCab"></div>
+
+           <div id="panTblPlanning"  class="suBfrmGen tblGeneral" style="overflow-x:auto; overflow-y:auto; "> 
+                <div id="tblPlanningDet"> </div>
+            </div>
+        </div>
+
+    </div>
+    
+    <div id="capaShInfoPlannig" class="toolTipInfo">    </div>
+
+
+    </article>
+
+</section>
+</body>
