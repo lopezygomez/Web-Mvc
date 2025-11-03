@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\PedroLopez\\Source\\Repos\\Test\\VsCode\\Web-Mvc\\Web-Mvc.csproj": {}
+    "c:\\Users\\PedroLopez\\Source\\Repos\\VsCode\\Web-Mvc\\Web-Mvc.csproj": {}
   },
   "projects": {
-    "c:\\Users\\PedroLopez\\Source\\Repos\\Test\\VsCode\\Web-Mvc\\Web-Mvc.csproj": {
+    "c:\\Users\\PedroLopez\\Source\\Repos\\VsCode\\Web-Mvc\\Web-Mvc.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\PedroLopez\\Source\\Repos\\Test\\VsCode\\Web-Mvc\\Web-Mvc.csproj",
+        "projectUniqueName": "c:\\Users\\PedroLopez\\Source\\Repos\\VsCode\\Web-Mvc\\Web-Mvc.csproj",
         "projectName": "Web-Mvc",
-        "projectPath": "c:\\Users\\PedroLopez\\Source\\Repos\\Test\\VsCode\\Web-Mvc\\Web-Mvc.csproj",
+        "projectPath": "c:\\Users\\PedroLopez\\Source\\Repos\\VsCode\\Web-Mvc\\Web-Mvc.csproj",
         "packagesPath": "C:\\Users\\PedroLopez\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\PedroLopez\\Source\\Repos\\Test\\VsCode\\Web-Mvc\\obj\\",
+        "outputPath": "c:\\Users\\PedroLopez\\Source\\Repos\\VsCode\\Web-Mvc\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
